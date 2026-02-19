@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to Turlock News</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid #d32f2f;
+        }
+
+        .header {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #d32f2f;
+            font-weight: bold;
+        }
+
+        .content {
+            font-size: 16px;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        .content p {
+            margin: 15px 0;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+
+        /* Red-Themed Button */
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: #d32f2f;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .btn:hover {
+            background-color: #b71c1c;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            .header {
+                font-size: 22px;
+            }
+
+            .content {
+                font-size: 14px;
+            }
+
+            .footer {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            Welcome to Turlock News!
+        </div>
+        <div class="content">
+            <p>Dear {{firstName}} {{lastName}},</p>
+            <p>We are thrilled to welcome you to <strong>Turlock News</strong>! 🚀 Stay informed with the latest and most reliable news updates.</p>
+            <p>Your Username: {{username}}</p>
+            <p>Your journey with us starts now!</p>
+            <div style="text-align: center;">
+                <a href="https://yourwebsite.com/login" class="btn">Go to Website</a>
+            </div>
+            <p>If you have any questions, feel free to reach out to us at <strong>support@turlock-news.com</strong>.</p>
+        </div>
+        <div class="footer">
+            Best regards,<br>
+            <strong>Team Turlock-News</strong>
+        </div>
+        <div class="footer">
+        <p>&copy; {{year}} Turlock-News. All rights reserved.</p>
+         </div>
+    </div>
+</body>
+</html> 
+ 

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Subscription Confirmation</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f9;
+    }
+
+    .container {
+        max-width: 600px;
+        margin: 30px auto;
+        padding: 25px;
+        background-color: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .header {
+        font-size: 26px;
+        margin-bottom: 25px;
+        color: #2a9d8f;
+        font-weight: bold;
+    }
+
+    .content {
+        font-size: 16px;
+        color: #333;
+        line-height: 1.8;
+    }
+
+    .content p {
+        margin: 15px 0;
+    }
+
+    .content ul {
+        padding-left: 20px;
+        margin: 15px 0;
+    }
+
+    .content ul li {
+        margin-bottom: 10px;
+    }
+
+    ul li strong {
+        color: #2a9d8f;
+    }
+
+    .footer {
+        margin-top: 30px;
+        font-size: 14px;
+        {{!-- text-align: center; --}}
+        color: #666;
+        border-top: 1px solid #eee;
+        padding-top: 20px;
+    }
+
+
+    /* Mobile Responsiveness */
+    @media (max-width: 600px) {
+        .container {
+            padding: 20px;
+        }
+
+        .header {
+            font-size: 22px;
+        }
+
+        .content {
+            font-size: 14px;
+        }
+
+        .footer {
+            font-size: 12px;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            Subscription Confirmation
+        </div>
+        <div class="content">
+            <p>Hello {{name}},</p>
+            <p>Thank you for subscribing to our <strong>{{subscriptionName}}</strong> plan.</p>
+            <p><strong>Subscription Details:</strong></p>
+            <ul>
+                <li><strong>Plan:</strong> {{subscriptionName}}</li>
+                <li><strong>Duration:</strong> {{duration}} month(s)</li>
+                <li><strong>Country:</strong> {{country}}</li>
+                <li><strong>Phone:</strong> {{phone}}</li>
+                <li><strong>Email:</strong> {{email}}</li>
+            </ul>
+            <p>We hope you enjoy the benefits of your subscription. If you have any questions, feel free to contact us at support@turlock-news.com.</p>
+        </div>
+        <div class="footer">
+            Best regards,<br>
+            Team Turlock-News
+        </div>
+
+    <div class="footer">
+      <p>&copy; {{year}} Turlock-News. All rights reserved.</p>
+    </div>
+    </div>
+</body>
+</html>
